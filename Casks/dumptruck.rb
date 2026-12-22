@@ -1,6 +1,6 @@
 cask "dumptruck" do
-  version "0.7.0-beta"
-  sha256 "b94713966b6cd1a542abb80daf8b37f1893f17be701d6437615d264eb29d3e99"
+  version "0.8.0-beta"
+  sha256 "c25e535a1a4fd48a83dfd2a66f4e7cd9d3c5a4204d23664ada180dbceda37b5c"
 
   url "https://github.com/MIM18-code/dumptruck/releases/download/v#{version}/Dumptruck-#{version}-arm64.dmg"
   name "Dumptruck"
